@@ -1593,6 +1593,8 @@ pub const SUPPORTED_FEATURE_FLAGS: &[&str] = &[
     "pm-32009-new-item-types",
     "pm-20558-migrate-myvault-to-myitems",
     "pm-35928-premium-user-health-reports",
+    // Custom
+    "vfo1-foundation",
 ];
 
 #[derive(Clone, Copy, Serialize)]
